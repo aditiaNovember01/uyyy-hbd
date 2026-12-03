@@ -224,7 +224,46 @@
 
         <div class="q-submit-wrap">
             <button class="q-submit" onclick="goToMain()">
-                <span>lihat hadiahnya</span> 🩷
+                <span>lihat Kejutannya</span> 🩷
+            </button>
+        </div>
+    </div>
+</div>
+
+<!-- ══════════════════════════════════════════
+     SCREEN 3 — FLASH SURPRISE (1, 2, 3 + FOTO)
+══════════════════════════════════════════ -->
+<div class="screen out gone" id="s-surprise">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="petal-wrap" id="surp-petal-wrap"></div>
+    <div class="surp-flash" id="surp-flash"></div>
+
+    <div class="surp-cd-wrap" id="surp-cd-wrap">
+        <div class="surp-cd-eyebrow">siap-siap ya... ✨</div>
+        <div class="surp-cd-num" id="surp-cd-num">1</div>
+    </div>
+
+    <div class="surp-stage" id="surp-stage">
+        <div class="surp-eyebrow"> Makasih Udah Lahir dan Mekar Seperti Bunga Ya</div>
+        <h2 class="surp-title">Selamat Ulang Tahun<br><span>Cantik Kuu</span> 🩷</h2>
+        <p class="surp-sub">klik salah satu fotonya untuk buka ucapan ya...</p>
+
+        <div class="surp-photos" id="surp-photos">
+            <button type="button" class="surp-photo" onclick="enterGreeting(this)">
+                <img src="/assets/images/WhatsApp Image 2026-12-02 at 21.58.11.jpeg" alt="Ipah 1">
+            </button>
+            <button type="button" class="surp-photo" onclick="enterGreeting(this)">
+                <img src="/assets/images/WhatsApp Image 2026-12-02 at 21.58.11 (1).jpeg" alt="Ipah 2">
+            </button>
+            <button type="button" class="surp-photo" onclick="enterGreeting(this)">
+                <img src="/assets/images/WhatsApp Image 2026-12-02 at 21.58.13.jpeg" alt="Ipah 3">
+            </button>
+            <button type="button" class="surp-photo" onclick="enterGreeting(this)">
+                <img src="/assets/images/WhatsApp Image 2026-12-02 at 21.58.14.jpeg" alt="Ipah 4">
+            </button>
+            <button type="button" class="surp-photo" onclick="enterGreeting(this)">
+                <img src="/assets/images/WhatsApp Image 2026-12-02 at 21.58.15.jpeg" alt="Ipah 5">
             </button>
         </div>
     </div>
@@ -339,23 +378,6 @@
         </div>
     </div>
 
-    <!-- GALLERY MODAL -->
-    <div class="gal-modal-backdrop" id="gal-modal" onclick="if(event.target===this)closeGalModal()">
-        <div class="gal-modal-card" role="dialog" aria-modal="true">
-            <button type="button" class="gal-modal-close" onclick="closeGalModal()" aria-label="Tutup">×</button>
-            <div class="gal-modal-pic">
-                <img id="gal-modal-img" src="/assets/images/WhatsApp Image 2026-12-02 at 21.58.11.jpeg" alt="Ipah">
-                <span class="gal-modal-heart">🩷</span>
-            </div>
-            <div class="gal-modal-title" id="gal-modal-title">yang ini cantik 🩷</div>
-            <div class="gal-modal-text" id="gal-modal-text">liat aja sendiri, manis banget kan?</div>
-            <div class="gal-modal-actions">
-                <button type="button" class="gal-nav-btn" onclick="closeGalModal()">liat foto</button>
-                <button type="button" class="gal-nav-btn primary" id="gal-modal-next" onclick="galModalNext()">lanjut lagi →</button>
-            </div>
-        </div>
-    </div>
-
     <div class="hline"><div class="hline-inner"></div></div>
 
     <!-- 24 HAL (ROMANTIC SLIDES) -->
@@ -451,7 +473,7 @@
         <div class="sec-label">Pesan untukmu 🩷</div>
         <div class="letter-outer">
             <div class="letter-card">
-                <div class="letter-text" id="letter-text">Ipah sayang,
+                <div class="letter-text" id="letter-text">Ipah Cantik,
 
 Hari ini bukan cuma tentang bertambahnya angka usiamu — tapi tentang merayakan betapa berartinya kehadiranmu di dunia ini, terutama di hidupku. Kamu sudah melewati banyak hal yang tidak selalu mudah, dan aku selalu bangga melihatmu tetap melangkah dengan hati yang sehangat itu.
 
@@ -560,6 +582,23 @@ Semoga setiap doa yang baru saja kamu bisikkan dalam hati satu per satu menemuka
     </div>
 
 </div><!-- /main -->
+
+<!-- GALLERY MODAL (outside #main so position:fixed always anchors to viewport) -->
+<div class="gal-modal-backdrop" id="gal-modal" onclick="if(event.target===this)closeGalModal()">
+    <div class="gal-modal-card" role="dialog" aria-modal="true">
+        <button type="button" class="gal-modal-close" onclick="closeGalModal()" aria-label="Tutup">×</button>
+        <div class="gal-modal-pic">
+            <img id="gal-modal-img" src="/assets/images/WhatsApp Image 2026-12-02 at 21.58.11.jpeg" alt="Ipah">
+            <span class="gal-modal-heart">🩷</span>
+        </div>
+        <div class="gal-modal-title" id="gal-modal-title">yang ini cantik 🩷</div>
+        <div class="gal-modal-text" id="gal-modal-text">liat aja sendiri, manis banget kan?</div>
+        <div class="gal-modal-actions">
+            <button type="button" class="gal-nav-btn" onclick="closeGalModal()">liat foto</button>
+            <button type="button" class="gal-nav-btn primary" id="gal-modal-next" onclick="galModalNext()">lanjut lagi →</button>
+        </div>
+    </div>
+</div>
 
 
 <script>window.__PLAYLIST__ = @json($playlist);</script>

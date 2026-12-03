@@ -5,6 +5,7 @@ const S={answers:{q1:'',q2:'',q3:'',q4:''},igStyle:'pink',igPhoto:'/assets/image
 function spawnPetals(id){const w=document.getElementById(id);if(!w)return;const c=['#f9a8c9','#f8d7e3','#f06292','#fce4ec','#e91e8c','#f48fb1'];for(let i=0;i<22;i++){const p=document.createElement('div');p.className='petal';p.style.cssText=`left:${Math.random()*100}vw;background:${c[i%c.length]};animation-duration:${13+Math.random()*10}s;animation-delay:${Math.random()*14}s;width:${7+Math.random()*7}px;height:${9+Math.random()*9}px;transform:rotate(${Math.random()*360}deg)`;w.appendChild(p);}}
 spawnPetals('gate-petal-wrap');
 spawnPetals('petal-wrap');
+spawnPetals('surp-petal-wrap');
 
 /* ═══ GATE ═══ */
 const noBtn=document.getElementById('gate-no-btn');
@@ -174,6 +175,7 @@ document.querySelectorAll('.q-input,.q-textarea').forEach(el=>el.addEventListene
     document.getElementById('q-fill').style.width=(filled/f.length*100)+'%';
 }));
 
+let surpStarted=false,surpPicked=false;
 function goToMain(){
     S.answers.q1=document.getElementById('q1').value.trim()||'bahagia';
     S.answers.q2=document.getElementById('q2').value.trim()||'semoga segalanya lebih baik.';
@@ -181,10 +183,53 @@ function goToMain(){
     S.answers.q4=document.getElementById('q4').value.trim()||'';
     slideOut('s-questions',()=>{
         document.getElementById('s-questions').style.display='none';
-        window.scrollTo(0,0);
-        document.getElementById('main').classList.add('show');
-        initMain();
+        slideIn('s-surprise');
+        startSurprise();
     });
+}
+
+function startSurprise(){
+    if(surpStarted)return;
+    surpStarted=true;
+    const cdWrap=document.getElementById('surp-cd-wrap');
+    const cdNum=document.getElementById('surp-cd-num');
+    const flash=document.getElementById('surp-flash');
+    const stage=document.getElementById('surp-stage');
+    if(!cdWrap||!cdNum||!stage){enterGreeting();return;}
+
+    let step=1;
+    const tick=()=>{
+        cdNum.textContent=step;
+        cdNum.style.animation='none';
+        void cdNum.offsetWidth;
+        cdNum.style.animation='';
+        if(step<3){
+            step++;
+            setTimeout(tick,680);
+        }else{
+            setTimeout(()=>{
+                if(flash){flash.classList.add('on');setTimeout(()=>flash.classList.remove('on'),180);}
+                cdWrap.classList.add('hide');
+                stage.classList.add('show');
+            },680);
+        }
+    };
+    tick();
+}
+
+function enterGreeting(btn){
+    if(surpPicked)return;
+    surpPicked=true;
+    if(btn)btn.classList.add('picked');
+    setTimeout(()=>{
+        slideOut('s-surprise',()=>{
+            const s=document.getElementById('s-surprise');
+            if(s)s.style.display='none';
+            window.scrollTo(0,0);
+            document.getElementById('main').classList.add('show');
+            initMain();
+        });
+    },btn?220:0);
 }
 
 /* ═══ SCREEN HELPERS ═══ */
@@ -233,6 +278,7 @@ function initReveal(){
 const GAL_DATA=[
     {
         src:'/assets/images/WhatsApp Image 2026-12-02 at 21.58.11.jpeg',
+        pos:'center 35%',
         teaser:'tap dulu coba...',
         btn:'👀 liat deh',
         title:'yang ini cantik 🩷',
@@ -241,6 +287,7 @@ const GAL_DATA=[
     },
     {
         src:'/assets/images/WhatsApp Image 2026-12-02 at 21.58.11 (1).jpeg',
+        pos:'center 65%',
         teaser:'yang kedua ini gimana ya...',
         btn:'✨ buka dong',
         title:'wehhh cantik sekali 😍',
@@ -249,6 +296,7 @@ const GAL_DATA=[
     },
     {
         src:'/assets/images/WhatsApp Image 2026-12-02 at 21.58.13.jpeg',
+        pos:'center 25%',
         teaser:'bentar, yang ini jangan kaget...',
         btn:'🩷 liat lagi',
         title:'masya allah cantikk sangatt ✨',
@@ -257,6 +305,7 @@ const GAL_DATA=[
     },
     {
         src:'/assets/images/WhatsApp Image 2026-12-02 at 21.58.14.jpeg',
+        pos:'center 40%',
         teaser:'apa semuanya cantik ya? coba klik lagi...',
         btn:'🤭 coba klik lagi',
         title:'aduhh cantik semua lagi 🥺🩷',
@@ -265,6 +314,7 @@ const GAL_DATA=[
     },
     {
         src:'/assets/images/WhatsApp Image 2026-12-02 at 21.58.15.jpeg',
+        pos:'center 42%',
         teaser:'tinggal satu lagi nih, penasaran ga?',
         btn:'🩷 buka yang terakhir',
         title:'aduhh cantik semua lagi 😭🩷',
@@ -306,6 +356,7 @@ function renderGallery(){
     if(!stage)return;
 
     img.src=item.src;
+    img.style.objectPosition=item.pos||'center';
     stage.classList.toggle('unlocked',open);
     stepText.textContent=`${i+1} / ${GAL_DATA.length}`;
     vTeaser.textContent=item.teaser;
@@ -331,7 +382,9 @@ function openGalModal(){
     const i=galState.idx,item=GAL_DATA[i];
     const modal=document.getElementById('gal-modal');
     if(!modal)return;
-    document.getElementById('gal-modal-img').src=item.src;
+    const mImg=document.getElementById('gal-modal-img');
+    mImg.src=item.src;
+    mImg.style.objectPosition=item.pos||'center';
     document.getElementById('gal-modal-title').textContent=item.title;
     document.getElementById('gal-modal-text').textContent=item.text;
     const mNext=document.getElementById('gal-modal-next');
