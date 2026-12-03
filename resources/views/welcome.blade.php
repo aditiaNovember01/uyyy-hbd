@@ -5,15 +5,58 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
 <title>For Ipah — 7 Desember</title>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/css/birthday.css">
+<link rel="stylesheet" href="/css/birthday.css?v={{ filemtime(public_path('css/birthday.css')) }}">
 </head>
 <body>
 
-<audio id="bg-audio" src="/assets/music/LANY - anything 4 u (Lyric Video).mp3" preload="auto" loop></audio>
-<button type="button" class="music-pill" id="music-pill" onclick="toggleMusic()" aria-label="Putar atau jeda musik">
-    <span class="music-pill-dot"></span>
-    <span id="music-pill-label">LANY · anything 4 u</span>
-</button>
+@php
+    $musicFiles = glob(public_path('assets/music/*.{mp3,m4a,ogg,wav,MP3,M4A,OGG,WAV}'), GLOB_BRACE) ?: [];
+    sort($musicFiles);
+    $playlist = array_map(function ($path) {
+        $file = basename($path);
+        $name = preg_replace('/\s*\((?:Lyric Video|Official Video|Official Audio|Audio)\)/i', '', pathinfo($file, PATHINFO_FILENAME));
+        return [
+            'title' => trim($name),
+            'src'   => '/assets/music/' . rawurlencode($file),
+        ];
+    }, $musicFiles);
+@endphp
+
+<audio id="bg-audio" preload="auto"></audio>
+
+<div class="music-player" id="music-player" style="display:none">
+    <div class="music-pill" id="music-pill">
+        <button type="button" class="mp-toggle-drawer" onclick="toggleMusicDrawer()" aria-label="Buka playlist">
+            <span class="music-pill-dot"></span>
+            <span class="mp-pill-title" id="music-pill-label">{{ $playlist[0]['title'] ?? 'Playlist' }}</span>
+            <span class="mp-pill-chev" id="mp-chev">▾</span>
+        </button>
+        <button type="button" class="mp-pill-power" id="mp-pill-power" onclick="toggleMusic()" aria-label="Matikan atau nyalakan musik">⏸</button>
+    </div>
+
+    <div class="music-drawer" id="music-drawer">
+        <div class="mp-head">
+            <div class="mp-now">Sedang diputar</div>
+            <button type="button" class="mp-speed" id="mp-speed" onclick="cycleMusicSpeed()">1x</button>
+        </div>
+        <div class="mp-title" id="mp-title">{{ $playlist[0]['title'] ?? 'Tidak ada lagu' }}</div>
+        <div class="mp-progress-wrap">
+            <input type="range" class="mp-seek" id="mp-seek" min="0" max="100" value="0" step="0.1" aria-label="Geser durasi lagu">
+            <div class="mp-times">
+                <span id="mp-cur">0:00</span>
+                <span id="mp-dur">0:00</span>
+            </div>
+        </div>
+        <div class="mp-controls">
+            <button type="button" class="mp-btn" onclick="seekMusic(-10)" title="Mundur 10 detik">« 10s</button>
+            <button type="button" class="mp-btn" onclick="prevTrack()" title="Lagu sebelumnya">‹</button>
+            <button type="button" class="mp-btn main" id="mp-play-btn" onclick="toggleMusic()">Matikan</button>
+            <button type="button" class="mp-btn" onclick="nextTrack()" title="Lagu berikutnya">›</button>
+            <button type="button" class="mp-btn" onclick="seekMusic(10)" title="Percepat 10 detik">10s »</button>
+        </div>
+        <div class="mp-list" id="mp-list"></div>
+    </div>
+</div>
 
 <!-- ══════════════════════════════════════════
      SCREEN 0 — GATE
@@ -519,6 +562,7 @@ Semoga setiap doa yang baru saja kamu bisikkan dalam hati satu per satu menemuka
 </div><!-- /main -->
 
 
-<script src="/assets/js/photobooth.js"></script>
-<script src="/js/birthday/app.js"></script>
+<script>window.__PLAYLIST__ = @json($playlist);</script>
+<script src="/assets/js/photobooth.js?v={{ filemtime(public_path('assets/js/photobooth.js')) }}"></script>
+<script src="/js/birthday/app.js?v={{ filemtime(public_path('js/birthday/app.js')) }}"></script>
 </body>

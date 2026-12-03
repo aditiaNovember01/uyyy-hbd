@@ -36,32 +36,134 @@ if(noBtn){
     noBtn.addEventListener('click',e=>{e.preventDefault();const r=noBtn.getBoundingClientRect();moveNoBtn(r.left+r.width/2,r.top+r.height/2);});
 }
 
-/* ═══ MUSIC ═══ */
+/* ═══ MUSIC & PLAYLIST ═══ */
+const MP={
+    tracks:(Array.isArray(window.__PLAYLIST__)&&window.__PLAYLIST__.length)?window.__PLAYLIST__:[{title:'LANY - anything 4 u',src:'/assets/music/LANY%20-%20anything%204%20u%20(Lyric%20Video).mp3'}],
+    idx:0,
+    speeds:[1,1.25,1.5],
+    speedIdx:0,
+    seeking:false
+};
+
+function fmtTime(sec){
+    if(!isFinite(sec)||sec<0)return '0:00';
+    const m=Math.floor(sec/60),s=Math.floor(sec%60);
+    return `${m}:${String(s).padStart(2,'0')}`;
+}
+
+function initPlaylist(){
+    const audio=document.getElementById('bg-audio'),list=document.getElementById('mp-list'),seek=document.getElementById('mp-seek');
+    if(!audio)return;
+    if(MP.tracks.length&&!audio.src){audio.src=MP.tracks[0].src;}
+    if(list){
+        list.innerHTML='';
+        MP.tracks.forEach((t,i)=>{
+            const b=document.createElement('button');b.type='button';b.className='mp-track';
+            b.innerHTML=`<span>🎵</span><span class="mp-track-name">${t.title}</span>`;
+            b.addEventListener('click',()=>playTrack(i));
+            list.appendChild(b);
+        });
+    }
+    if(seek){
+        seek.addEventListener('input',()=>{
+            MP.seeking=true;
+            if(audio.duration){
+                const target=(parseFloat(seek.value)/100)*audio.duration;
+                document.getElementById('mp-cur').textContent=fmtTime(target);
+            }
+        });
+        seek.addEventListener('change',()=>{
+            if(audio.duration){audio.currentTime=(parseFloat(seek.value)/100)*audio.duration;}
+            MP.seeking=false;
+        });
+    }
+    audio.addEventListener('timeupdate',()=>{
+        if(MP.seeking||!audio.duration)return;
+        const pct=(audio.currentTime/audio.duration)*100;
+        if(seek)seek.value=pct;
+        const cur=document.getElementById('mp-cur'),dur=document.getElementById('mp-dur');
+        if(cur)cur.textContent=fmtTime(audio.currentTime);
+        if(dur)dur.textContent=fmtTime(audio.duration);
+    });
+    audio.addEventListener('loadedmetadata',()=>{
+        const dur=document.getElementById('mp-dur');
+        if(dur)dur.textContent=fmtTime(audio.duration);
+    });
+    audio.addEventListener('ended',()=>{
+        if(MP.tracks.length>1)nextTrack();
+        else{audio.currentTime=0;audio.play().catch(()=>{});}
+    });
+    syncMusicUI();
+}
+
+function syncMusicUI(){
+    const audio=document.getElementById('bg-audio'),player=document.getElementById('music-player');
+    const lbl=document.getElementById('music-pill-label'),title=document.getElementById('mp-title');
+    const pwr=document.getElementById('mp-pill-power'),playBtn=document.getElementById('mp-play-btn');
+    const t=MP.tracks[MP.idx]||{title:'Playlist'};
+    if(lbl)lbl.textContent=t.title;
+    if(title)title.textContent=t.title;
+    const paused=!audio||audio.paused;
+    if(player)player.classList.toggle('paused',paused);
+    if(pwr)pwr.textContent=paused?'▶':'⏸';
+    if(playBtn)playBtn.textContent=paused?'Nyalakan':'Matikan';
+    document.querySelectorAll('#mp-list .mp-track').forEach((el,i)=>el.classList.toggle('active',i===MP.idx));
+}
+
+function playTrack(i){
+    const audio=document.getElementById('bg-audio');if(!audio||!MP.tracks.length)return;
+    MP.idx=(i+MP.tracks.length)%MP.tracks.length;
+    audio.src=MP.tracks[MP.idx].src;
+    audio.playbackRate=MP.speeds[MP.speedIdx];
+    audio.play().catch(()=>{});
+    syncMusicUI();
+}
+function nextTrack(){playTrack(MP.idx+1);}
+function prevTrack(){playTrack(MP.idx-1);}
+function seekMusic(delta){
+    const audio=document.getElementById('bg-audio');if(!audio||!audio.duration)return;
+    audio.currentTime=Math.max(0,Math.min(audio.duration,audio.currentTime+delta));
+}
+function cycleMusicSpeed(){
+    const audio=document.getElementById('bg-audio'),btn=document.getElementById('mp-speed');
+    MP.speedIdx=(MP.speedIdx+1)%MP.speeds.length;
+    const sp=MP.speeds[MP.speedIdx];
+    if(audio)audio.playbackRate=sp;
+    if(btn)btn.textContent=sp+'x';
+}
+function toggleMusicDrawer(){
+    const player=document.getElementById('music-player');
+    if(player)player.classList.toggle('drawer-open');
+}
+
 function onVinylClick(){
     if(S.musicPlaying)return;
     S.musicPlaying=true;
     const audio=document.getElementById('bg-audio');
-    if(audio&&audio.src)audio.play().catch(()=>{});
+    if(audio){
+        if(!audio.src&&MP.tracks.length)audio.src=MP.tracks[0].src;
+        audio.playbackRate=MP.speeds[MP.speedIdx];
+        audio.play().catch(()=>{});
+    }
     document.getElementById('vinyl').classList.add('spin');
     document.getElementById('tonearm').classList.add('play');
     document.getElementById('vinyl-play').classList.add('hide');
     document.getElementById('music-cta').classList.add('show');
-    const pill=document.getElementById('music-pill');
-    if(pill)pill.classList.add('show');
+    const player=document.getElementById('music-player');
+    if(player){player.style.display='';player.classList.add('show');}
+    syncMusicUI();
 }
 function toggleMusic(){
-    const audio=document.getElementById('bg-audio'),pill=document.getElementById('music-pill'),lbl=document.getElementById('music-pill-label');
+    const audio=document.getElementById('bg-audio');
     if(!audio)return;
     if(audio.paused){
-        audio.play().catch(()=>{});
-        if(pill)pill.classList.remove('paused');
-        if(lbl)lbl.textContent='LANY · anything 4 u';
+        audio.play().then(syncMusicUI).catch(syncMusicUI);
     }else{
         audio.pause();
-        if(pill)pill.classList.add('paused');
-        if(lbl)lbl.textContent='Musik dijeda';
+        syncMusicUI();
     }
 }
+initPlaylist();
 (function(){const w=document.getElementById('vinyl-wrap');if(!w)return;w.addEventListener('click',onVinylClick);w.addEventListener('touchend',e=>{e.preventDefault();onVinylClick();},{passive:false});})();
 
 function goToQuestions(){slideOut('s-music',()=>{slideIn('s-gate');setTimeout(initNoBtnPos,100);});}
