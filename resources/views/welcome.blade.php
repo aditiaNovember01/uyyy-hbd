@@ -9,7 +9,11 @@
 </head>
 <body>
 
-<audio id="bg-audio" loop></audio>
+<audio id="bg-audio" src="/assets/music/LANY - anything 4 u (Lyric Video).mp3" preload="auto" loop></audio>
+<button type="button" class="music-pill" id="music-pill" onclick="toggleMusic()" aria-label="Putar atau jeda musik">
+    <span class="music-pill-dot"></span>
+    <span id="music-pill-label">LANY · anything 4 u</span>
+</button>
 
 <!-- ══════════════════════════════════════════
      SCREEN 0 — GATE
@@ -110,7 +114,7 @@
     <div class="music-sub">Ada sesuatu yang disiapkan<br>spesial untukmu hari ini.</div>
 
     <div class="music-cta" id="music-cta">
-        <div class="music-cta-hint">musik sudah menyala</div>
+        <div class="music-cta-hint">🎵 LANY — anything 4 u</div>
         <button class="music-btn" onclick="goToQuestions()">Buka &rarr;</button>
     </div>
 </div>

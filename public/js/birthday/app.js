@@ -46,6 +46,21 @@ function onVinylClick(){
     document.getElementById('tonearm').classList.add('play');
     document.getElementById('vinyl-play').classList.add('hide');
     document.getElementById('music-cta').classList.add('show');
+    const pill=document.getElementById('music-pill');
+    if(pill)pill.classList.add('show');
+}
+function toggleMusic(){
+    const audio=document.getElementById('bg-audio'),pill=document.getElementById('music-pill'),lbl=document.getElementById('music-pill-label');
+    if(!audio)return;
+    if(audio.paused){
+        audio.play().catch(()=>{});
+        if(pill)pill.classList.remove('paused');
+        if(lbl)lbl.textContent='LANY · anything 4 u';
+    }else{
+        audio.pause();
+        if(pill)pill.classList.add('paused');
+        if(lbl)lbl.textContent='Musik dijeda';
+    }
 }
 (function(){const w=document.getElementById('vinyl-wrap');if(!w)return;w.addEventListener('click',onVinylClick);w.addEventListener('touchend',e=>{e.preventDefault();onVinylClick();},{passive:false});})();
 

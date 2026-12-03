@@ -310,6 +310,37 @@ body::before {
 .music-btn:active { transform: scale(.96); box-shadow: 0 4px 14px rgba(233,30,140,.25); }
 
 audio { display: none; }
+.music-pill {
+    position: fixed; top: 14px; right: 14px; z-index: 320;
+    display: none; align-items: center; gap: .45rem;
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1.5px solid rgba(249, 168, 201, 0.45);
+    border-radius: 100px;
+    padding: .42rem .85rem;
+    font-family: 'DM Sans', sans-serif;
+    font-size: .66rem; letter-spacing: .04em; color: var(--text);
+    box-shadow: 0 6px 20px rgba(240, 98, 146, 0.16);
+    cursor: pointer;
+    transition: transform .18s ease, opacity .25s ease;
+}
+.music-pill.show { display: inline-flex; }
+.music-pill:active { transform: scale(.95); }
+.music-pill-dot {
+    width: 7px; height: 7px; border-radius: 50%;
+    background: var(--p3);
+    animation: musicPulse 1.2s ease-in-out infinite;
+}
+.music-pill.paused .music-pill-dot {
+    background: var(--text-m);
+    animation: none;
+    opacity: .5;
+}
+@keyframes musicPulse {
+    0%, 100% { transform: scale(1); opacity: 1; }
+    50% { transform: scale(1.45); opacity: .55; }
+}
 
 /* ════════════════════════════════════════
    SCREEN 2 — QUESTIONS
