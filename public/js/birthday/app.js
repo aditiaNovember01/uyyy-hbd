@@ -277,46 +277,46 @@ function initReveal(){
 /* ═══ GALLERY STEP-BY-STEP ═══ */
 const GAL_DATA=[
     {
-        src:'/assets/images/WhatsApp Image 2026-12-02 at 21.58.11.jpeg',
+        src:'/assets/images/WhatsApp Image 2026-12-03 at 12.27.17.jpeg',
         pos:'center 35%',
-        teaser:'tap dulu coba...',
-        btn:'👀 liat deh',
-        title:'yang ini cantik 🩷',
-        text:'liat aja sendiri, manis banget kan?',
-        nextLabel:'lanjut lagi →'
+        teaser:'Klik Pahh coba...',
+        btn:'👀 Cantik kan',
+        title:'yapp Cantik Sekali 🩷',
+        text:'liat aja sendiri, Cantik banget kan?',
+        nextLabel:'lanjut Pahhh →'
     },
     {
-        src:'/assets/images/WhatsApp Image 2026-12-02 at 21.58.11 (1).jpeg',
+        src:'/assets/images/WhatsApp Image 2026-12-03 at 12.26.48.jpeg',
         pos:'center 65%',
-        teaser:'yang kedua ini gimana ya...',
-        btn:'✨ buka dong',
-        title:'wehhh cantik sekali 😍',
-        text:'seriusan, yang ini bikin senyum-senyum sendiri.',
-        nextLabel:'masih ada lagi →'
+        teaser:'Sama Sih Sama Sama Cantik...',
+        btn:'✨ buka Pahh',
+        title:'Ahahaha cantik sekali anak mama salmi ni😍',
+        text:'serius , Cantik Sekali.',
+        nextLabel:'masih Banyak Pahh , Lanjutt →'
     },
     {
-        src:'/assets/images/WhatsApp Image 2026-12-02 at 21.58.13.jpeg',
+        src:'/assets/images/WhatsApp Image 2026-12-03 at 12.26.03.jpeg',
         pos:'center 25%',
-        teaser:'bentar, yang ini jangan kaget...',
-        btn:'🩷 liat lagi',
+        teaser:'Waitt, yang Ini Full Damage nyaaa...',
+        btn:'🩷 liat lagi lahh',
         title:'masya allah cantikk sangatt ✨',
-        text:'adem banget ngeliatnya, ga bohong.',
-        nextLabel:'coba cek lagi →'
+        text:'adem kek Adem Sari, ga bohong.',
+        nextLabel:'Lanjut lagi →'
     },
     {
-        src:'/assets/images/WhatsApp Image 2026-12-02 at 21.58.14.jpeg',
+        src:'/assets/images/WhatsApp Image 2026-12-03 at 12.26.48.jpeg',
         pos:'center 40%',
-        teaser:'apa semuanya cantik ya? coba klik lagi...',
-        btn:'🤭 coba klik lagi',
+        teaser:'Ini semuanya cantik ya?  ...',
+        btn:'🤭 Lanjut klik Pahhh',
         title:'aduhh cantik semua lagi 🥺🩷',
-        text:'beneran ga ada yang gagal sama sekali ini mah.',
+        text:'ga ada yang ga cantik ini mah.',
         nextLabel:'satu lagi nih →'
     },
     {
-        src:'/assets/images/WhatsApp Image 2026-12-02 at 21.58.15.jpeg',
+        src:'/assets/images/WhatsApp Image 2026-12-03 at 12.27.46.jpeg',
         pos:'center 42%',
-        teaser:'tinggal satu lagi nih, penasaran ga?',
-        btn:'🩷 buka yang terakhir',
+        teaser:'hehe terakhir dehh?',
+        btn:'🩷 klik dong Pahhh',
         title:'aduhh cantik semua lagi 😭🩷',
         text:'yaudah lanjut scroll ke bawah deh cantik~',
         nextLabel:'lanjut scroll ke bawah ↓'

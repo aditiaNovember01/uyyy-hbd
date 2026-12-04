@@ -382,7 +382,7 @@
 
     <!-- 24 HAL (ROMANTIC SLIDES) -->
     <div class="wrap reveal">
-        <div class="sec-label">Tentang Ipah 🩷</div>
+        <div class="sec-label">Cerita Dikit Tentang Ipah 🩷</div>
         <div class="things-slider-shell">
             <div class="things-top-bar">
                 <span class="things-swipe-hint">geser atau tekan panah →</span>
@@ -394,70 +394,69 @@
                     <div class="thing-slide">
                         <div class="thing-slide-head">
                             <span class="thing-num">01</span>
-                            <span class="thing-badge">Alasan Terbaik 🩷</span>
+                            <span class="thing-badge">My First Love 🩷</span>
                         </div>
-                        <div class="thing-title">Senyummu selalu menang</div>
-                        <div class="thing-text">Senyummu bukan sekadar manis — ia seperti cahaya kecil yang selalu berhasil menyelamatkan hariku, bahkan di saat dunia terasa paling riuh.</div>
+                        <div class="thing-title">Senyummu selalu lekat di ginjal</div>
+                        <div class="thing-text">Ga terasa 11 Tahun sejak pertama kali ku liat senyum mu yang menawan yang bikin hati melepuh gak karuan , selamat Ulang tahun yaa .</div>
                     </div>
                     <div class="thing-slide">
                         <div class="thing-slide-head">
                             <span class="thing-num">02</span>
-                            <span class="thing-badge">Hadiah Desember ✨</span>
+                            <span class="thing-badge">the best day in december ✨</span>
                         </div>
-                        <div class="thing-title">Penutup tahun paling indah</div>
-                        <div class="thing-text">Tuhan menghadirkanmu di bulan Desember bukan tanpa alasan; kamu lahir seperti jawaban dari banyak doa baik yang diam-diam ditunggu.</div>
+                        <div class="thing-title">hari ulang tahun mu</div>
+                        <div class="thing-text">Hari ini senin 07 December 2026 Genap bertambah nya usiamu yang ke 24 tahun , Selamat ulang tahun ya ipah.</div>
                     </div>
                     <div class="thing-slide">
                         <div class="thing-slide-head">
                             <span class="thing-num">03</span>
-                            <span class="thing-badge">Sagittarius 🏹</span>
+                            <span class="thing-badge">Cantik "hangat Dan menenangkan".</span>
                         </div>
                         <div class="thing-title">Hangat &amp; menenangkan</div>
-                        <div class="thing-text">Kamu punya cara yang lembut untuk bikin orang di dekatmu merasa nyaman, diterima, dan pulang — bahkan tanpa perlu banyak kata.</div>
+                        <div class="thing-text">Ketawa mu yang riang bikin hati ingin selalu pulang tapi sayang jarak kita ribuan 1.008 KM Jauhnya jika butuh waktu 23 jam 49 menit untuk sampe kesana.</div>
                     </div>
                     <div class="thing-slide">
                         <div class="thing-slide-head">
                             <span class="thing-num">04</span>
-                            <span class="thing-badge">24 Tahun Kuat 🌸</span>
+                            <span class="thing-badge">Wanita Kuat Dan Tanggung 🌸</span>
                         </div>
-                        <div class="thing-title">Hebat melewati badai</div>
-                        <div class="thing-text">Di balik tawamu yang ceria, aku tahu ada banyak luka dan lelah yang pernah kamu simpan sendiri. Terima kasih sudah bertahan sehebat ini.</div>
+                        <div class="thing-title">Badai Topan DIhantam nya aja ni</div>
+                        <div class="thing-text">Di balik tawamu yang ceria, aku tahu ada banyak luka dan lelah yang pernah kamu simpan sendiri. Terima kasih sudah bertahan sehebat ini , Selamat Ulang Tahun Cantik.</div>
                     </div>
                     <div class="thing-slide">
                         <div class="thing-slide-head">
                             <span class="thing-num">05</span>
-                            <span class="thing-badge">Deg-degan 💓</span>
+                            <span class="thing-badge">Special Women</span>
                         </div>
-                        <div class="thing-title">Cuma kamu orangnya</div>
-                        <div class="thing-text">Dari sekian banyak wajah yang pernah singgah, cuma kamu satu-satunya yang hadirnya selalu berhasil bikin hati Adit berdebar seperti hari pertama.</div>
+                        <div class="thing-title">Yapppp kamu orangnya</div>
+                        <div class="thing-text">Dari sekian banyak tempat yang kujelajahi ga ada wanita seperti kamu yang pernah hadir di hidup adit.</div>
                     </div>
-                    <div class="thing-slide">
-                        <div class="thing-slide-head">
-                            <span class="thing-num">06</span>
-                            <span class="thing-badge">Sederhana Tapi Penuh 🌷</span>
-                        </div>
-                        <div class="thing-title">Bersamamu selalu cukup</div>
-                        <div class="thing-text">Bersamamu, hal-hal paling sederhana berubah jadi kenangan yang ingin kuulang berkali-kali. Asal ada kamu, semuanya langsung terasa lengkap.</div>
-                    </div>
-                    <div class="thing-slide">
-                        <div class="thing-slide-head">
-                            <span class="thing-num">07</span>
-                            <span class="thing-badge">Doa Diam-Diam 🤍</span>
-                        </div>
-                        <div class="thing-title">Semoga selalu dijaga</div>
-                        <div class="thing-text">Setiap kali melihatmu tertawa lepas, ada satu doa yang diam-diam selalu kupanjatkan: semoga semesta memperlakukanmu selembut hatimu.</div>
-                    </div>
-                    <div class="thing-slide">
-                        <div class="thing-slide-head">
-                            <span class="thing-num">08</span>
-                            <span class="thing-badge">Untuk Selamanya 🩷</span>
-                        </div>
-                        <div class="thing-title">Berharga apa adanya</div>
-                        <div class="thing-text">Kamu berharga bukan karena kamu harus selalu sempurna, tapi karena kamu adalah Ipah — seseorang yang selalu layak dicintai dengan tulus.</div>
-                    </div>
-                </div>
-            </div>
+                  <div class="thing-slide">
+    <div class="thing-slide-head">
+        <span class="thing-num">06</span>
+        <span class="thing-badge">Hal Kecil Tentang Kita 🌷</span>
+    </div>
+    <div class="thing-title">Aku suka hal-hal kecil bersamamu</div>
+    <div class="thing-text">Entah kenapa, hal sesederhana ngobrol sama kamu, bercanda bareng, atau sekadar tahu kabarmu bisa bikin hariku jauh lebih baik. Mungkin memang sesederhana itu bahagiaku, ada kamu di dalamnya.</div>
+</div>
 
+<div class="thing-slide">
+    <div class="thing-slide-head">
+        <span class="thing-num">07</span>
+        <span class="thing-badge">Satu Harapan Dariku 🤍</span>
+    </div>
+    <div class="thing-title">Jangan pernah merasa sendirian</div>
+    <div class="thing-text">Aku memang nggak selalu bisa ada di sampingmu setiap waktu, tapi aku harap kamu tahu kalau ada seseorang yang selalu ingin melihatmu baik-baik saja. Kalau dunia lagi terasa berat, jangan dipendam sendiri ya. Aku mau jadi tempat kamu bercerita, tanpa harus takut dihakimi.</div>
+</div>
+
+<div class="thing-slide">
+    <div class="thing-slide-head">
+        <span class="thing-num">08</span>
+        <span class="thing-badge">Tentang Kamu & Aku 🩷</span>
+    </div>
+    <div class="thing-title">Kalau boleh, aku mau terus sama kamu</div>
+    <div class="thing-text">Aku nggak bisa janji kalau semuanya akan selalu mudah. Kita mungkin bakal punya hari yang menyebalkan, salah paham, atau bahkan saling diam. Tapi satu hal yang aku mau, jangan gampang menyerah sama kita. Aku masih ingin banyak cerita, banyak tertawa, dan menciptakan kenangan bareng kamu, Ipah. Semoga kali ini dan seterusnya, kita tetap saling memilih.</div>
+</div>
             <div class="things-controls">
                 <button type="button" class="things-arrow" id="things-prev" onclick="slideThing(-1)" aria-label="Slide sebelumnya">‹</button>
                 <div class="things-dots" id="things-dots"></div>
@@ -480,7 +479,7 @@ Hari ini bukan cuma tentang bertambahnya angka usiamu — tapi tentang merayakan
 Semoga setiap doa yang baru saja kamu bisikkan dalam hati satu per satu menemukan jalannya. Semoga langkahmu di usia 24 dipeluk banyak bahagia, dan semoga kamu tidak pernah lupa: di mana pun kamu berada, ada seseorang yang selalu mendoakanmu diam-diam dan bersyukur karena pernah mengenalmu sedekat ini.</div>
                 <div class="letter-from">
                     <div class="letter-from-line"></div>
-                    <div class="letter-from-text">dari Adit, yang <span>selalu menyayangimu</span></div>
+                    <div class="letter-from-text">dari Adit, For <span>My first Love</span></div>
                 </div>
             </div>
         </div>
