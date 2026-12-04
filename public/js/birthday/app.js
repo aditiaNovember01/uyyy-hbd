@@ -1,5 +1,5 @@
 /* ═══ STATE ═══ */
-const S={answers:{q1:'',q2:'',q3:'',q4:''},igStyle:'pink',igPhoto:'/assets/images/WhatsApp Image 2026-12-02 at 21.58.15.jpeg',musicPlaying:false};
+const S={answers:{q1:'',q2:'',q3:'',q4:''},igStyle:'pink',igPhoto:'/assets/images/imgforslider/WhatsApp Image 2026-12-03 at 12.27.17.jpeg',musicPlaying:false};
 
 /* ═══ PETALS ═══ */
 function spawnPetals(id){const w=document.getElementById(id);if(!w)return;const c=['#f9a8c9','#f8d7e3','#f06292','#fce4ec','#e91e8c','#f48fb1'];for(let i=0;i<22;i++){const p=document.createElement('div');p.className='petal';p.style.cssText=`left:${Math.random()*100}vw;background:${c[i%c.length]};animation-duration:${13+Math.random()*10}s;animation-delay:${Math.random()*14}s;width:${7+Math.random()*7}px;height:${9+Math.random()*9}px;transform:rotate(${Math.random()*360}deg)`;w.appendChild(p);}}
@@ -277,7 +277,7 @@ function initReveal(){
 /* ═══ GALLERY STEP-BY-STEP ═══ */
 const GAL_DATA=[
     {
-        src:'/assets/images/WhatsApp Image 2026-12-03 at 12.27.17.jpeg',
+        src:'/assets/images/imgforslider/WhatsApp Image 2026-12-03 at 12.27.17.jpeg',
         pos:'center 35%',
         teaser:'Klik Pahh coba...',
         btn:'👀 Cantik kan',
@@ -286,16 +286,16 @@ const GAL_DATA=[
         nextLabel:'lanjut Pahhh →'
     },
     {
-        src:'/assets/images/WhatsApp Image 2026-12-03 at 12.26.48.jpeg',
+        src:'/assets/images/imgforslider/WhatsApp Image 2026-12-03 at 12.26.48.jpeg',
         pos:'center 65%',
         teaser:'Sama Sih Sama Sama Cantik...',
         btn:'✨ buka Pahh',
-        title:'Ahahaha cantik sekali anak mama salmi ni😍',
-        text:'serius , Cantik Sekali.',
-        nextLabel:'masih Banyak Pahh , Lanjutt →'
+        title:'Ahahaha cantik sekali anak mama salmi ni 😍',
+        text:'serius, Cantik Sekali.',
+        nextLabel:'masih Banyak Pahh, Lanjutt →'
     },
     {
-        src:'/assets/images/WhatsApp Image 2026-12-03 at 12.26.03.jpeg',
+        src:'/assets/images/imgforslider/WhatsApp Image 2026-12-03 at 12.26.03.jpeg',
         pos:'center 25%',
         teaser:'Waitt, yang Ini Full Damage nyaaa...',
         btn:'🩷 liat lagi lahh',
@@ -304,16 +304,43 @@ const GAL_DATA=[
         nextLabel:'Lanjut lagi →'
     },
     {
-        src:'/assets/images/WhatsApp Image 2026-12-03 at 12.26.48.jpeg',
+        src:'/assets/images/imgforslider/WhatsApp Image 2026-12-03 at 12.26.14.jpeg',
+        pos:'center 30%',
+        teaser:'masih ada lagi ni Pahh...',
+        btn:'🤭 klik lagi Pahhh',
+        title:'aduhh makin cantik aja ni orang 🥺🩷',
+        text:'beneran ga ada abisnya ini cantiknya.',
+        nextLabel:'lanjut satu lagi →'
+    },
+    {
+        src:'/assets/images/imgforslider/WhatsApp Image 2026-12-03 at 12.26.25.jpeg',
         pos:'center 40%',
         teaser:'Ini semuanya cantik ya?  ...',
         btn:'🤭 Lanjut klik Pahhh',
-        title:'aduhh cantik semua lagi 🥺🩷',
+        title:'cantik semua oi 🥺🩷',
         text:'ga ada yang ga cantik ini mah.',
         nextLabel:'satu lagi nih →'
     },
     {
-        src:'/assets/images/WhatsApp Image 2026-12-03 at 12.27.46.jpeg',
+        src:'/assets/images/imgforslider/WhatsApp Image 2026-12-03 at 12.26.32.jpeg',
+        pos:'center 35%',
+        teaser:'satu lagi satu lagi...',
+        btn:'🩷 klik lagi yuk',
+        title:'ya ampun cantik terus sih 😭🩷',
+        text:'literally tiap foto cantik semua.',
+        nextLabel:'hampir selesai nih →'
+    },
+    {
+        src:'/assets/images/imgforslider/WhatsApp Image 2026-12-03 at 12.26.35.jpeg',
+        pos:'center 38%',
+        teaser:'nih yang terakhir banget deh...',
+        btn:'🩷 buka yang terakhir',
+        title:'cantik yang terakhir juga 😍🩷',
+        text:'oke itu tadi semua cantik, tapi kamu tetep yang tercantik.',
+        nextLabel:'lanjut scroll ke bawah ↓'
+    },
+    {
+        src:'/assets/images/imgforslider/WhatsApp Image 2026-12-03 at 12.27.46.jpeg',
         pos:'center 42%',
         teaser:'hehe terakhir dehh?',
         btn:'🩷 klik dong Pahhh',

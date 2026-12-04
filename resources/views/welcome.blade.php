@@ -251,19 +251,19 @@
 
         <div class="surp-photos" id="surp-photos">
             <button type="button" class="surp-photo" onclick="enterGreeting(this)">
-                <img src="/assets/images/WhatsApp Image 2026-12-02 at 21.58.11.jpeg" alt="Ipah 1">
+                <img src="/assets/images/imgforslider/WhatsApp Image 2026-12-03 at 12.26.03.jpeg" alt="Ipah 1">
             </button>
             <button type="button" class="surp-photo" onclick="enterGreeting(this)">
-                <img src="/assets/images/WhatsApp Image 2026-12-02 at 21.58.11 (1).jpeg" alt="Ipah 2">
+                <img src="/assets/images/imgforslider/WhatsApp Image 2026-12-03 at 12.26.25.jpeg" alt="Ipah 2">
             </button>
             <button type="button" class="surp-photo" onclick="enterGreeting(this)">
-                <img src="/assets/images/WhatsApp Image 2026-12-02 at 21.58.13.jpeg" alt="Ipah 3">
+                <img src="/assets/images/imgforslider/WhatsApp Image 2026-12-03 at 12.26.48.jpeg" alt="Ipah 3">
             </button>
             <button type="button" class="surp-photo" onclick="enterGreeting(this)">
-                <img src="/assets/images/WhatsApp Image 2026-12-02 at 21.58.14.jpeg" alt="Ipah 4">
+                <img src="/assets/images/imgforslider/WhatsApp Image 2026-12-03 at 12.27.17.jpeg" alt="Ipah 4">
             </button>
             <button type="button" class="surp-photo" onclick="enterGreeting(this)">
-                <img src="/assets/images/WhatsApp Image 2026-12-02 at 21.58.15.jpeg" alt="Ipah 5">
+                <img src="/assets/images/imgforslider/WhatsApp Image 2026-12-03 at 12.27.46.jpeg" alt="Ipah 5">
             </button>
         </div>
     </div>
@@ -306,7 +306,7 @@
         <!-- photo portrait dengan border cantik -->
         <div class="hero-photo-frame">
             <div class="hero-photo-circle">
-                <img src="/assets/images/WhatsApp Image 2026-12-02 at 21.58.15.jpeg" alt="Ipah">
+                <img src="/assets/images/imgforslider/WhatsApp Image 2026-12-03 at 12.27.17.jpeg" alt="Ipah">
             </div>
             <div class="hero-badge">🩷</div>
             <div class="hero-nametag">Ipah 🩷</div>
@@ -360,7 +360,7 @@
 
         <div class="gal-stage-wrap">
             <div class="gal-stage" id="gal-stage" onclick="galUnlockCurrent()">
-                <img id="gal-img" src="/assets/images/WhatsApp Image 2026-12-02 at 21.58.11.jpeg" alt="Ipah">
+                <img id="gal-img" src="/assets/images/imgforslider/WhatsApp Image 2026-12-03 at 12.27.17.jpeg" alt="Ipah">
                 <div class="gal-veil" id="gal-veil">
                     <div class="gal-veil-teaser" id="gal-veil-teaser">tap dulu coba...</div>
                     <button type="button" class="gal-unlock-btn" id="gal-unlock-btn" onclick="event.stopPropagation();galUnlockCurrent()">
@@ -431,32 +431,32 @@
                         <div class="thing-title">Yapppp kamu orangnya</div>
                         <div class="thing-text">Dari sekian banyak tempat yang kujelajahi ga ada wanita seperti kamu yang pernah hadir di hidup adit.</div>
                     </div>
-                  <div class="thing-slide">
-    <div class="thing-slide-head">
-        <span class="thing-num">06</span>
-        <span class="thing-badge">Hal Kecil Tentang Kita 🌷</span>
-    </div>
-    <div class="thing-title">Aku suka hal-hal kecil bersamamu</div>
-    <div class="thing-text">Entah kenapa, hal sesederhana ngobrol sama kamu, bercanda bareng, atau sekadar tahu kabarmu bisa bikin hariku jauh lebih baik. Mungkin memang sesederhana itu bahagiaku, ada kamu di dalamnya.</div>
-</div>
-
-<div class="thing-slide">
-    <div class="thing-slide-head">
-        <span class="thing-num">07</span>
-        <span class="thing-badge">Satu Harapan Dariku 🤍</span>
-    </div>
-    <div class="thing-title">Jangan pernah merasa sendirian</div>
-    <div class="thing-text">Aku memang nggak selalu bisa ada di sampingmu setiap waktu, tapi aku harap kamu tahu kalau ada seseorang yang selalu ingin melihatmu baik-baik saja. Kalau dunia lagi terasa berat, jangan dipendam sendiri ya. Aku mau jadi tempat kamu bercerita, tanpa harus takut dihakimi.</div>
-</div>
-
-<div class="thing-slide">
-    <div class="thing-slide-head">
-        <span class="thing-num">08</span>
-        <span class="thing-badge">Tentang Kamu & Aku 🩷</span>
-    </div>
-    <div class="thing-title">Kalau boleh, aku mau terus sama kamu</div>
-    <div class="thing-text">Aku nggak bisa janji kalau semuanya akan selalu mudah. Kita mungkin bakal punya hari yang menyebalkan, salah paham, atau bahkan saling diam. Tapi satu hal yang aku mau, jangan gampang menyerah sama kita. Aku masih ingin banyak cerita, banyak tertawa, dan menciptakan kenangan bareng kamu, Ipah. Semoga kali ini dan seterusnya, kita tetap saling memilih.</div>
-</div>
+                    <div class="thing-slide">
+                        <div class="thing-slide-head">
+                            <span class="thing-num">06</span>
+                            <span class="thing-badge">Hal Kecil Tentang Kita 🌷</span>
+                        </div>
+                        <div class="thing-title">Aku suka hal-hal kecil bersamamu</div>
+                        <div class="thing-text">Entah kenapa, hal sesederhana ngobrol sama kamu, bercanda bareng, atau sekadar tahu kabarmu bisa bikin hariku jauh lebih baik. Mungkin memang sesederhana itu bahagiaku, ada kamu di dalamnya.</div>
+                    </div>
+                    <div class="thing-slide">
+                        <div class="thing-slide-head">
+                            <span class="thing-num">07</span>
+                            <span class="thing-badge">Satu Harapan Dariku 🤍</span>
+                        </div>
+                        <div class="thing-title">Jangan pernah merasa sendirian</div>
+                        <div class="thing-text">Aku memang nggak selalu bisa ada di sampingmu setiap waktu, tapi aku harap kamu tahu kalau ada seseorang yang selalu ingin melihatmu baik-baik saja. Kalau dunia lagi terasa berat, jangan dipendam sendiri ya. Aku mau jadi tempat kamu bercerita, tanpa harus takut dihakimi.</div>
+                    </div>
+                    <div class="thing-slide">
+                        <div class="thing-slide-head">
+                            <span class="thing-num">08</span>
+                            <span class="thing-badge">Tentang Kamu &amp; Aku 🩷</span>
+                        </div>
+                        <div class="thing-title">Kalau boleh, aku mau terus sama kamu</div>
+                        <div class="thing-text">Aku nggak bisa janji kalau semuanya akan selalu mudah. Kita mungkin bakal punya hari yang menyebalkan, salah paham, atau bahkan saling diam. Tapi satu hal yang aku mau, jangan gampang menyerah sama kita. Aku masih ingin banyak cerita, banyak tertawa, dan menciptakan kenangan bareng kamu, Ipah. Semoga kali ini dan seterusnya, kita tetap saling memilih.</div>
+                    </div>
+                </div>
+            </div>
             <div class="things-controls">
                 <button type="button" class="things-arrow" id="things-prev" onclick="slideThing(-1)" aria-label="Slide sebelumnya">‹</button>
                 <div class="things-dots" id="things-dots"></div>
@@ -587,7 +587,7 @@ Semoga setiap doa yang baru saja kamu bisikkan dalam hati satu per satu menemuka
     <div class="gal-modal-card" role="dialog" aria-modal="true">
         <button type="button" class="gal-modal-close" onclick="closeGalModal()" aria-label="Tutup">×</button>
         <div class="gal-modal-pic">
-            <img id="gal-modal-img" src="/assets/images/WhatsApp Image 2026-12-02 at 21.58.11.jpeg" alt="Ipah">
+            <img id="gal-modal-img" src="/assets/images/imgforslider/WhatsApp Image 2026-12-03 at 12.27.17.jpeg" alt="Ipah">
             <span class="gal-modal-heart">🩷</span>
         </div>
         <div class="gal-modal-title" id="gal-modal-title">yang ini cantik 🩷</div>
@@ -604,3 +604,4 @@ Semoga setiap doa yang baru saja kamu bisikkan dalam hati satu per satu menemuka
 <script src="/assets/js/photobooth.js?v={{ filemtime(public_path('assets/js/photobooth.js')) }}"></script>
 <script src="/js/birthday/app.js?v={{ filemtime(public_path('js/birthday/app.js')) }}"></script>
 </body>
+</html>
